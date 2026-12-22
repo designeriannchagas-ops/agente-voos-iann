@@ -7649,7 +7649,6 @@
      "menor_preco": 4048,
      "nivel_preco": null,
      "faixa_tipica": null,
-     "historico_google": [],
      "ofertas": [
       {
        "preco": 4048,
@@ -7748,7 +7747,6 @@
      "menor_preco": 3796,
      "nivel_preco": null,
      "faixa_tipica": null,
-     "historico_google": [],
      "ofertas": [
       {
        "preco": 3796,
@@ -7848,7 +7846,6 @@
      "menor_preco": 4048,
      "nivel_preco": null,
      "faixa_tipica": null,
-     "historico_google": [],
      "ofertas": [
       {
        "preco": 4048,
@@ -7924,6 +7921,309 @@
       },
       {
        "preco": 5932,
+       "companhias": [
+        "Iberia"
+       ],
+       "paradas": 0,
+       "escalas": [],
+       "duracao_min": 470,
+       "partida": "2027-05-11 16:55",
+       "chegada": "2027-05-12 05:45",
+       "destino": "MAD",
+       "voos": [
+        "IB 150"
+       ]
+      }
+     ],
+     "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTA1LTExagcIARIDRk9ScgcIARIDTElTcgcIARIDT1BPcgcIARIDTUFEGjASCjIwMjctMDUtMjZqBwgBEgNMSVNqBwgBEgNPUE9qBwgBEgNNQURyBwgBEgNGT1JAAUgBcAGYAQE&tfu=EgIIAQ"
+    }
+   ]
+  },
+  {
+   "quando": "2026-12-22T17:13:51+00:00",
+   "resultados": [
+    {
+     "ida": "2027-05-11",
+     "volta": "2027-05-25",
+     "dias": 14,
+     "menor_preco": 4040,
+     "nivel_preco": null,
+     "faixa_tipica": null,
+     "historico_google": [],
+     "ofertas": [
+      {
+       "preco": 4040,
+       "companhias": [
+        "Tap Air Portugal"
+       ],
+       "paradas": 1,
+       "escalas": [
+        "LIS"
+       ],
+       "duracao_min": 685,
+       "partida": "2027-05-11 22:55",
+       "chegada": "2027-05-12 15:20",
+       "destino": "MAD",
+       "voos": [
+        "TP 36",
+        "TP 1014"
+       ]
+      },
+      {
+       "preco": 4117,
+       "companhias": [
+        "Tap Air Portugal"
+       ],
+       "paradas": 1,
+       "escalas": [
+        "LIS"
+       ],
+       "duracao_min": 725,
+       "partida": "2027-05-11 22:55",
+       "chegada": "2027-05-12 15:00",
+       "destino": "OPO",
+       "voos": [
+        "TP 36",
+        "TP 1928"
+       ]
+      },
+      {
+       "preco": 4122,
+       "companhias": [
+        "Tap Air Portugal"
+       ],
+       "paradas": 0,
+       "escalas": [],
+       "duracao_min": 440,
+       "partida": "2027-05-11 22:55",
+       "chegada": "2027-05-12 10:15",
+       "destino": "LIS",
+       "voos": [
+        "TP 36"
+       ]
+      },
+      {
+       "preco": 4807,
+       "companhias": [
+        "Iberia"
+       ],
+       "paradas": 0,
+       "escalas": [],
+       "duracao_min": 470,
+       "partida": "2027-05-11 16:55",
+       "chegada": "2027-05-12 05:45",
+       "destino": "MAD",
+       "voos": [
+        "IB 150"
+       ]
+      },
+      {
+       "preco": 5002,
+       "companhias": [
+        "LATAM",
+        "Tap Air Portugal"
+       ],
+       "paradas": 2,
+       "escalas": [
+        "GRU",
+        "LIS"
+       ],
+       "duracao_min": 1895,
+       "partida": "2027-05-11 03:25",
+       "chegada": "2027-05-12 15:00",
+       "destino": "OPO",
+       "voos": [
+        "LA 3325",
+        "LA 8146",
+        "TP 1928"
+       ]
+      }
+     ],
+     "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTA1LTExagcIARIDRk9ScgcIARIDTElTcgcIARIDT1BPcgcIARIDTUFEGjASCjIwMjctMDUtMjVqBwgBEgNMSVNqBwgBEgNPUE9qBwgBEgNNQURyBwgBEgNGT1JAAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+     "ida": "2027-05-10",
+     "volta": "2027-05-25",
+     "dias": 15,
+     "menor_preco": 3789,
+     "nivel_preco": null,
+     "faixa_tipica": null,
+     "historico_google": [],
+     "ofertas": [
+      {
+       "preco": 3789,
+       "companhias": [
+        "LATAM",
+        "Tap Air Portugal"
+       ],
+       "paradas": 1,
+       "escalas": [
+        "LIS"
+       ],
+       "duracao_min": 1735,
+       "partida": "2027-05-10 06:05",
+       "chegada": "2027-05-11 15:00",
+       "destino": "OPO",
+       "voos": [
+        "LA 8150",
+        "TP 1928"
+       ]
+      },
+      {
+       "preco": 3963,
+       "companhias": [
+        "LATAM",
+        "Tap Air Portugal"
+       ],
+       "paradas": 2,
+       "escalas": [
+        "GRU",
+        "LIS"
+       ],
+       "duracao_min": 1440,
+       "partida": "2027-05-10 13:00",
+       "chegada": "2027-05-11 17:00",
+       "destino": "OPO",
+       "voos": [
+        "LA 3319",
+        "LA 8148",
+        "TP 1930"
+       ]
+      },
+      {
+       "preco": 4040,
+       "companhias": [
+        "Tap Air Portugal"
+       ],
+       "paradas": 1,
+       "escalas": [
+        "LIS"
+       ],
+       "duracao_min": 685,
+       "partida": "2027-05-10 22:55",
+       "chegada": "2027-05-11 15:20",
+       "destino": "MAD",
+       "voos": [
+        "TP 36",
+        "TP 1014"
+       ]
+      },
+      {
+       "preco": 4122,
+       "companhias": [
+        "Tap Air Portugal"
+       ],
+       "paradas": 0,
+       "escalas": [],
+       "duracao_min": 440,
+       "partida": "2027-05-10 22:55",
+       "chegada": "2027-05-11 10:15",
+       "destino": "LIS",
+       "voos": [
+        "TP 36"
+       ]
+      },
+      {
+       "preco": 4807,
+       "companhias": [
+        "Iberia"
+       ],
+       "paradas": 0,
+       "escalas": [],
+       "duracao_min": 470,
+       "partida": "2027-05-10 16:55",
+       "chegada": "2027-05-11 05:45",
+       "destino": "MAD",
+       "voos": [
+        "IB 150"
+       ]
+      }
+     ],
+     "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTA1LTEwagcIARIDRk9ScgcIARIDTElTcgcIARIDT1BPcgcIARIDTUFEGjASCjIwMjctMDUtMjVqBwgBEgNMSVNqBwgBEgNPUE9qBwgBEgNNQURyBwgBEgNGT1JAAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+     "ida": "2027-05-11",
+     "volta": "2027-05-26",
+     "dias": 15,
+     "menor_preco": 4040,
+     "nivel_preco": null,
+     "faixa_tipica": null,
+     "historico_google": [],
+     "ofertas": [
+      {
+       "preco": 4040,
+       "companhias": [
+        "Tap Air Portugal"
+       ],
+       "paradas": 1,
+       "escalas": [
+        "LIS"
+       ],
+       "duracao_min": 685,
+       "partida": "2027-05-11 22:55",
+       "chegada": "2027-05-12 15:20",
+       "destino": "MAD",
+       "voos": [
+        "TP 36",
+        "TP 1014"
+       ]
+      },
+      {
+       "preco": 4117,
+       "companhias": [
+        "Tap Air Portugal"
+       ],
+       "paradas": 1,
+       "escalas": [
+        "LIS"
+       ],
+       "duracao_min": 725,
+       "partida": "2027-05-11 22:55",
+       "chegada": "2027-05-12 15:00",
+       "destino": "OPO",
+       "voos": [
+        "TP 36",
+        "TP 1928"
+       ]
+      },
+      {
+       "preco": 4122,
+       "companhias": [
+        "Tap Air Portugal"
+       ],
+       "paradas": 0,
+       "escalas": [],
+       "duracao_min": 440,
+       "partida": "2027-05-11 22:55",
+       "chegada": "2027-05-12 10:15",
+       "destino": "LIS",
+       "voos": [
+        "TP 36"
+       ]
+      },
+      {
+       "preco": 5356,
+       "companhias": [
+        "LATAM",
+        "Tap Air Portugal"
+       ],
+       "paradas": 2,
+       "escalas": [
+        "REC",
+        "LIS"
+       ],
+       "duracao_min": 1250,
+       "partida": "2027-05-11 19:35",
+       "chegada": "2027-05-12 21:25",
+       "destino": "MAD",
+       "voos": [
+        "LA 4782",
+        "TP 16",
+        "TP 1020"
+       ]
+      },
+      {
+       "preco": 5926,
        "companhias": [
         "Iberia"
        ],
